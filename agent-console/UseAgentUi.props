@@ -1,0 +1,15 @@
+<!--
+  Gives a console program the shared look with one line in its .csproj and no code changes:
+
+    <Import Project="..\agent-console\UseAgentUi.props" />
+
+  Delete that line to take the look away again.
+-->
+<Project>
+
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)AgentUi\AgentUi.csproj" />
+    <Compile Include="$(MSBuildThisFileDirectory)AutoStyle.cs" Link="AgentUiAutoStyle.cs" />
+  </ItemGroup>
+
+</Project>

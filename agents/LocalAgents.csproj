@@ -11,5 +11,6 @@
     <PackageReference Include="Microsoft.Agents.AI" Version="1.29.0" />
     <PackageReference Include="OllamaSharp" Version="5.5.7" />
   </ItemGroup>
+  <Import Project="..\agent-console\UseAgentUi.props" />
 
 </Project>

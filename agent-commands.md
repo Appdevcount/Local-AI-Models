@@ -5,6 +5,7 @@ Run on this PC on 2026-12-30. Copy each block into a PowerShell terminal (VS Cod
 - The sample output is from real runs on this PC. Folder paths are shown as you will see them.
 - The model's wording and the times differ from run to run. The radar shows different news each day.
 - Steps 1 to 5 use **practice data** in a temporary folder. Your real notes are not touched until step 6.
+- In a terminal, both agents now show the [shared console look](console-ui.md): headings as `◆`, bullets as `▸`, tool lines as badges, in colour. The sample output below shows the plain text, which is what you get when piped and what drafts contain.
 
 | Agent | What it does | Steps |
 | --- | --- | --- |

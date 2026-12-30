@@ -7,6 +7,11 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="themes.json" LogicalName="AgentUi.themes.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Agents.AI" Version="1.29.0" />
     <PackageReference Include="Spectre.Console" Version="0.58.0" />
   </ItemGroup>
 

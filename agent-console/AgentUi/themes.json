@@ -1,0 +1,125 @@
+// The built-in themes. Edit this file to change them for good (then rebuild), or override
+// any of them, or add your own, in your theme.json without rebuilding.
+//
+// Each theme is designed for the "terminalBackground" shown. A program does not change your
+// terminal's background, so set that colour in your terminal if you want the exact look.
+// "muted" is for details, "text" for replies, "onAccent" for writing on a coloured badge.
+{
+  // ---------------------------------------------------------------- soft, dark background
+  "midnight": {
+    "about": "Cool blue and violet, after Tokyo Night",
+    "background": "dark", "terminalBackground": "#1A1B26",
+    "accent": "#7AA2F7", "prompt": "#BB9AF7", "text": "#C0CAF5", "muted": "#8A92B8",
+    "success": "#9ECE6A", "warning": "#E0AF68", "error": "#F7768E", "code": "#7DCFFF", "onAccent": "#16161E",
+    "gradient": ["#2AC3DE", "#7AA2F7", "#BB9AF7"]
+  },
+  "nord": {
+    "about": "Calm arctic blues, low saturation",
+    "background": "dark", "terminalBackground": "#2E3440",
+    "accent": "#88C0D0", "prompt": "#C3A0BD", "text": "#D8DEE9", "muted": "#A0AABF",
+    "success": "#A3BE8C", "warning": "#EBCB8B", "error": "#E09CA3", "code": "#8FBCBB", "onAccent": "#2E3440",
+    "gradient": ["#8FBCBB", "#88C0D0", "#81A1C1"]
+  },
+  "mocha": {
+    "about": "Soft pastels, after Catppuccin Mocha",
+    "background": "dark", "terminalBackground": "#1E1E2E",
+    "accent": "#89B4FA", "prompt": "#CBA6F7", "text": "#CDD6F4", "muted": "#9399B2",
+    "success": "#A6E3A1", "warning": "#F9E2AF", "error": "#F38BA8", "code": "#94E2D5", "onAccent": "#11111B",
+    "gradient": ["#89B4FA", "#CBA6F7", "#F5C2E7"]
+  },
+  "rosepine": {
+    "about": "Muted rose and iris, after Rose Pine",
+    "background": "dark", "terminalBackground": "#191724",
+    "accent": "#C4A7E7", "prompt": "#EBBCBA", "text": "#E0DEF4", "muted": "#908CAA",
+    "success": "#9CCFD8", "warning": "#F6C177", "error": "#EB6F92", "code": "#9CCFD8", "onAccent": "#191724",
+    "gradient": ["#EBBCBA", "#C4A7E7", "#9CCFD8"]
+  },
+  "everforest": {
+    "about": "Gentle forest greens, very restful",
+    "background": "dark", "terminalBackground": "#2D353B",
+    "accent": "#8CC6BE", "prompt": "#DCA8C0", "text": "#D3C6AA", "muted": "#A6B0A0",
+    "success": "#A7C080", "warning": "#DBBC7F", "error": "#EC9A9C", "code": "#8FCA9E", "onAccent": "#2D353B",
+    "gradient": ["#A7C080", "#83C092", "#7FBBB3"]
+  },
+  "gruvbox": {
+    "about": "Warm retro tones, low glare",
+    "background": "dark", "terminalBackground": "#282828",
+    "accent": "#8FB3A6", "prompt": "#D99AAC", "text": "#EBDBB2", "muted": "#A89984",
+    "success": "#B8BB26", "warning": "#FABD2F", "error": "#FC8070", "code": "#8EC07C", "onAccent": "#282828",
+    "gradient": ["#B8BB26", "#FABD2F", "#FE8019"]
+  },
+  "solarized": {
+    "about": "Teal and blue, after Solarized Dark",
+    "background": "dark", "terminalBackground": "#002B36",
+    "accent": "#4BA3E3", "prompt": "#A3A7E6", "text": "#B4C0C0", "muted": "#93A1A1",
+    "success": "#9DB300", "warning": "#CB9B0A", "error": "#FF7B76", "code": "#35B8AE", "onAccent": "#002B36",
+    "gradient": ["#2AA198", "#3A9BDC", "#8A8FD8"]
+  },
+
+  // ---------------------------------------------------------------- soft, light background
+  "latte": {
+    "about": "Soft light theme, after Catppuccin Latte",
+    "background": "light", "terminalBackground": "#EFF1F5",
+    "accent": "#1757D6", "prompt": "#7A2FDB", "text": "#4C4F69", "muted": "#5C5F77",
+    "success": "#2B711D", "warning": "#8A5409", "error": "#C00D34", "code": "#0D686E", "onAccent": "#FFFFFF",
+    "gradient": ["#1E66F5", "#8839EF", "#C2489E"]
+  },
+  "solarized-light": {
+    "about": "Warm paper, after Solarized Light",
+    "background": "light", "terminalBackground": "#FDF6E3",
+    "accent": "#1A69A4", "prompt": "#555AAE", "text": "#43565D", "muted": "#586C73",
+    "success": "#5A6900", "warning": "#7F5F00", "error": "#BC2724", "code": "#1A6C66", "onAccent": "#FDF6E3",
+    "gradient": ["#1F7F78", "#2378B8", "#5F64B8"]
+  },
+  "light": {
+    "about": "Crisp colours for a white background",
+    "background": "light", "terminalBackground": "#FFFFFF",
+    "accent": "#2456C4", "prompt": "#6A3FB5", "text": "#24292F", "muted": "#57606A",
+    "success": "#1A7F37", "warning": "#8A5D00", "error": "#C62828", "code": "#00696F", "onAccent": "#FFFFFF",
+    "gradient": ["#0B6BCB", "#6A3FB5", "#B4236A"]
+  },
+
+  // ---------------------------------------------------------------- vivid, dark background
+  "aurora": {
+    "about": "Vivid teal, green and violet",
+    "background": "dark", "terminalBackground": "#0B1120",
+    "accent": "#2DD4BF", "prompt": "#A78BFA", "text": "#D6E4F0", "muted": "#8795A6",
+    "success": "#86EFAC", "warning": "#FCD34D", "error": "#FB7185", "code": "#67E8F9", "onAccent": "#0B1120",
+    "gradient": ["#34D399", "#22D3EE", "#A78BFA"]
+  },
+  "ember": {
+    "about": "Vivid orange and pink",
+    "background": "dark", "terminalBackground": "#1F1410",
+    "accent": "#FF9E64", "prompt": "#FF6AC1", "text": "#F2E2D5", "muted": "#A3968C",
+    "success": "#A6D189", "warning": "#E5C07B", "error": "#FF7A7A", "code": "#FFD580", "onAccent": "#1F1410",
+    "gradient": ["#FFD166", "#FF7A59", "#FF4D8D"]
+  },
+  "neon": {
+    "about": "Bright cyan and magenta, high saturation",
+    "background": "dark", "terminalBackground": "#0A0A12",
+    "accent": "#00E5FF", "prompt": "#FF5CE1", "text": "#E4E6F5", "muted": "#8A8FB0",
+    "success": "#39FF88", "warning": "#FFE600", "error": "#FF6680", "code": "#B6FF00", "onAccent": "#0A0A12",
+    "gradient": ["#00E5FF", "#8F75FF", "#FF2BD6"]
+  },
+  "gold": {
+    "about": "Black and gold",
+    "background": "dark", "terminalBackground": "#14110A",
+    "accent": "#D4AF37", "prompt": "#E8C872", "text": "#EDE3C8", "muted": "#9C9278",
+    "success": "#9CC58B", "warning": "#F0A04B", "error": "#E8808A", "code": "#F3E2A9", "onAccent": "#1A1406",
+    "gradient": ["#B08A35", "#E6C45C", "#FFF1C1"]
+  },
+
+  // ---------------------------------------------------------------- accessibility
+  "contrast": {
+    "about": "High contrast, for bright rooms or tired eyes",
+    "background": "dark", "terminalBackground": "#000000",
+    "accent": "#5FD7FF", "prompt": "#FFAFFF", "text": "#FFFFFF", "muted": "#C6C6C6",
+    "success": "#5FFF87", "warning": "#FFD75F", "error": "#FF9C9C", "code": "#AFFFFF", "onAccent": "#000000",
+    "gradient": ["#5FD7FF", "#FFFFFF", "#FFAFFF"]
+  },
+  "plain": {
+    "about": "No colour at all",
+    "background": "any",
+    "gradient": []
+  }
+}
