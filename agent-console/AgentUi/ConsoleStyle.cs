@@ -200,7 +200,7 @@ internal sealed partial class StyledWriter(TextWriter target, Theme theme, bool 
         {
             target.Write(Inline(text));
         }
-        return theme.Text;
+        return theme.ReplyColor;
     }
 
     // Bold, code and web addresses inside a line.
@@ -210,14 +210,14 @@ internal sealed partial class StyledWriter(TextWriter target, Theme theme, bool 
         var done = 0;
         foreach (Match match in Highlights().Matches(text))
         {
-            result.Append(Paint(text[done..match.Index], theme.Text));
+            result.Append(Paint(text[done..match.Index], theme.ReplyColor));
             result.Append(
                 match.Groups["bold"] is { Success: true } bold ? Paint(bold.Value, theme.Prompt, bold: true)
                 : match.Groups["code"] is { Success: true } code ? Paint(code.Value, theme.Code)
                 : Paint(match.Value, theme.Accent));
             done = match.Index + match.Length;
         }
-        return result.Append(Paint(text[done..], theme.Text)).ToString();
+        return result.Append(Paint(text[done..], theme.ReplyColor)).ToString();
     }
 
     private static string Paint(string text, Color color, bool bold = false, Color? background = null)

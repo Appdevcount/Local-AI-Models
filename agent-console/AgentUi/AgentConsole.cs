@@ -105,7 +105,7 @@ public sealed class AgentConsole
             line.Append(" YOU ", BadgeFor(theme, theme.Prompt));
             line.Append(" ", On(theme.Text));
             line.Append(" tool ", BadgeFor(theme, theme.Accent));
-            line.Append(" text ", On(theme.Text));
+            line.Append(" reply ", On(theme.ReplyColor));
             line.Append("code ", On(theme.Code));
             line.Append(Theme.Ascii ? "+ " : "✓ ", On(theme.Success));
             line.Append("! ", On(theme.Warning));

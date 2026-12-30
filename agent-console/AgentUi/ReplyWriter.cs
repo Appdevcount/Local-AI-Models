@@ -33,7 +33,7 @@ internal sealed class ReplyWriter(IAnsiConsole console, Theme theme)
     private bool Bar => _rich && theme.AnswerBar;
     private Style Normal => _heading
         ? new Style(theme.Accent, decoration: Decoration.Bold)
-        : new Style(theme.Text);
+        : new Style(theme.ReplyColor);
 
     /// <summary>Takes the next piece of the reply, already free of control characters.</summary>
     public void Write(string text)

@@ -12,6 +12,8 @@ public sealed record Theme
     public required Color Accent { get; init; }
     public required Color Prompt { get; init; }
     public required Color Text { get; init; }
+    public Color? Reply { get; init; }                         // what the agent says
+    public Color ReplyColor => Reply ?? Text;                  // text colour unless a theme sets reply
     public required Color Muted { get; init; }
     public required Color Success { get; init; }
     public required Color Warning { get; init; }

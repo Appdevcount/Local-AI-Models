@@ -3,13 +3,14 @@
 //
 // Each theme is designed for the "terminalBackground" shown. A program does not change your
 // terminal's background, so set that colour in your terminal if you want the exact look.
-// "muted" is for details, "text" for replies, "onAccent" for writing on a coloured badge.
+// "muted" is for details, "text" for ordinary writing, "onAccent" for writing on a coloured badge.
+// "reply" is the colour of what the agent says; a theme without it uses "text".
 {
   // ---------------------------------------------------------------- soft, dark background
   "midnight": {
     "about": "Cool blue and violet, after Tokyo Night",
     "background": "dark", "terminalBackground": "#1A1B26",
-    "accent": "#7AA2F7", "prompt": "#BB9AF7", "text": "#C0CAF5", "muted": "#8A92B8",
+    "accent": "#7AA2F7", "prompt": "#BB9AF7", "text": "#C0CAF5", "reply": "#00A86B", "muted": "#8A92B8",
     "success": "#9ECE6A", "warning": "#E0AF68", "error": "#F7768E", "code": "#7DCFFF", "onAccent": "#16161E",
     "gradient": ["#2AC3DE", "#7AA2F7", "#BB9AF7"]
   },
@@ -74,7 +75,7 @@
   "light": {
     "about": "Crisp colours for a white background",
     "background": "light", "terminalBackground": "#FFFFFF",
-    "accent": "#2456C4", "prompt": "#6A3FB5", "text": "#24292F", "muted": "#57606A",
+    "accent": "#2456C4", "prompt": "#6A3FB5", "text": "#24292F", "reply": "#00A86B", "muted": "#57606A",
     "success": "#1A7F37", "warning": "#8A5D00", "error": "#C62828", "code": "#00696F", "onAccent": "#FFFFFF",
     "gradient": ["#0B6BCB", "#6A3FB5", "#B4236A"]
   },

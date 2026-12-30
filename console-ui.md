@@ -211,12 +211,15 @@ Type `/reload` after saving. Your file from the first version still works; delet
 | --- | --- |
 | `accent` | Tool badges, headings, borders, menu selection |
 | `prompt` | `YOU` badge, bullets, bold words |
-| `text` | Replies |
+| `reply` | What the agent says. Green in `midnight` and `light`; other themes use `text` |
+| `text` | Other writing: header details, section titles, table cells |
 | `muted` | Timing, hints, tool results |
 | `code` | Code and tool inputs |
 | `success`, `warning`, `error` | The three message types |
 | `onAccent` | Writing on a coloured badge |
 | `gradient` | Title, rules, speaker name, reply bar (a list of colours) |
+
+To pick your own reply colour for every theme, set `"colors": { "reply": "#9ECE6A" }`. In the older agents, which print plain lines, the reply colour applies to all ordinary output.
 
 To change the built-in set for good, edit [AgentUi/themes.json](agent-console/AgentUi/themes.json). It is built into the library, so rebuild afterwards.
 

@@ -15,7 +15,7 @@ public static class ThemeStore
     private const string Fallback = "midnight";
 
     private static readonly string[] ColorNames =
-        ["accent", "prompt", "text", "muted", "success", "warning", "error", "code", "onAccent"];
+        ["accent", "prompt", "text", "reply", "muted", "success", "warning", "error", "code", "onAccent"];
 
     private static readonly string[] OtherNames = ["base", "about", "background", "terminalBackground", "gradient"];
 
@@ -29,7 +29,7 @@ public static class ThemeStore
             // "mine": { "base": "nord", "about": "My colours", "accent": "#88C0D0", "gradient": ["#8FBCBB", "#B48EAD"] },
             // "gruvbox": { "text": "#FBF1C7" }
           },
-          // Names: accent, prompt, text, muted, success, warning, error, code, onAccent, gradient
+          // Names: accent, prompt, text, reply, muted, success, warning, error, code, onAccent, gradient
 
           // Changes applied on top of whichever theme is in use, for example "accent": "#00D7AF"
           "colors": {},
@@ -240,6 +240,7 @@ public static class ThemeStore
             Accent = Ink("accent"),
             Prompt = Ink("prompt"),
             Text = Ink("text"),
+            Reply = fields.ContainsKey("reply") ? Ink("reply") : null,
             Muted = Ink("muted"),
             Success = Ink("success"),
             Warning = Ink("warning"),
@@ -281,6 +282,7 @@ public static class ThemeStore
             Accent = Pick("accent", theme.Accent),
             Prompt = Pick("prompt", theme.Prompt),
             Text = Pick("text", theme.Text),
+            Reply = colors.TryGetValue("reply", out var reply) ? reply : theme.Reply,
             Muted = Pick("muted", theme.Muted),
             Success = Pick("success", theme.Success),
             Warning = Pick("warning", theme.Warning),
